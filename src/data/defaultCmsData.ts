@@ -15,7 +15,7 @@ export const DEFAULT_CMS_STORE: CmsStore = {
     brandName: '익산 센트럴카운티',
     brandSubtitle: '공공지원민간임대주택',
     phoneNumber: '1688-8768',
-    modelHouseAddress: '전북특별자치도 익산시 송학동 908 (학곤로 154-26)',
+    modelHouseAddress: '',
     siteAddress: '전북특별자치도 익산시 송학동 322-2번지 일원',
     developerName: '라송산업(주)',
     constructorName: '(주)한토건설',
@@ -63,7 +63,7 @@ export const DEFAULT_CMS_STORE: CmsStore = {
       aerialImageUrl: '/assets/aistudio/_____2026-12-14_113222_47b56ea5.png',
       rows: [
         { id: 'r1', label: '사업명', value: '익산 라송 센트럴카운티 공공지원민간임대주택' },
-        { id: 'r2', label: '대지위치', value: '전북특별자치도 익산시 송학동 322-2번지 일원 (학곤로 154-26)' },
+        { id: 'r2', label: '대지위치', value: '전북특별자치도 익산시 송학동 322-2번지 일원' },
         { id: 'r3', label: '건축규모', value: '지하 2층 ~ 지상 최고 28층, 총 10개동' },
         { id: 'r4', label: '총 세대수', value: '총 866세대 (전용 59㎡ 221세대 / 84㎡ A·B·C 645세대)' },
         { id: 'r5', label: '주차대수', value: '총 1,299대 (세대당 1.5대 수준)' },
@@ -289,7 +289,7 @@ export const DEFAULT_CMS_STORE: CmsStore = {
       summary:
         '원활하고 쾌적한 관람을 위해 사전 방문 예약을 권장합니다. 평일·주말 오전 10시부터 오후 6시까지 전문 상담사가 대기합니다.',
       content:
-        '익산 센트럴카운티 홍보관은 주말 및 공휴일에도 정상 운영되며, 방문 고객님께 타입별 상세 모형도와 보증금·월 임대료 전환 옵션 등 1:1 맞춤형 상담을 제공해 드립니다.\n\n홈페이지 하단 [관심고객 등록]을 남겨주시거나 대표번호 1688-8768로 연락 주시면 대기 시간 없이 바로 안내받으실 수 있습니다.\n\n주소: 전북특별자치도 익산시 학곤로 154-26 (송학동 908)',
+        '익산 센트럴카운티 홍보관은 주말 및 공휴일에도 정상 운영되며, 방문 고객님께 타입별 상세 모형도와 보증금·월 임대료 전환 옵션 등 1:1 맞춤형 상담을 제공해 드립니다.\n\n홈페이지 하단 [관심고객 등록]을 남겨주시거나 대표번호 1688-8768로 연락 주시면 대기 시간 없이 바로 안내받으실 수 있습니다.',
       imageUrl: '/src/assets/images/community_fitness_lounge_1797212376833.jpg',
       publishedAt: '2026-12-02',
       pinned: false,

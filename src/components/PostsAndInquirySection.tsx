@@ -343,9 +343,9 @@ export function PostsAndInquirySection({
                 <div className="flex items-start gap-3.5 pt-4 border-t border-slate-100">
                   <MapPin className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'var(--cc-accent)' }} />
                   <div>
-                    <p className="text-xs font-medium text-slate-500">홍보관 · 현장 위치</p>
+                    <p className="text-xs font-medium text-slate-500">현장 위치</p>
                     <p className="text-sm font-medium text-slate-900 mt-0.5">
-                      {content.modelHouseAddress}
+                      {content.siteAddress}
                     </p>
                   </div>
                 </div>

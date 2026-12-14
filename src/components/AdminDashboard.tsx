@@ -955,20 +955,6 @@ export function AdminDashboard({ initialStore, onStoreChange, onExit }: AdminDas
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-slate-700 mb-1">홍보관 주소</label>
-                      <input
-                        type="text"
-                        value={store.content.modelHouseAddress}
-                        onChange={(e) =>
-                          setStore((s) => ({
-                            ...s,
-                            content: { ...s.content, modelHouseAddress: e.target.value },
-                          }))
-                        }
-                        className="w-full px-3 py-2 text-sm border border-slate-300 rounded-md"
-                      />
-                    </div>
-                    <div>
                       <label className="block text-xs font-semibold text-slate-700 mb-1">현장 위치</label>
                       <input
                         type="text"

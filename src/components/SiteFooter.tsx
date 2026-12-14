@@ -34,7 +34,6 @@ export function SiteFooter({ content, onOpenAdmin }: SiteFooterProps) {
             <p className="text-sm text-slate-600 mb-4">{content.brandSubtitle}</p>
             <div className="space-y-1 text-xs sm:text-sm text-slate-500">
               <p>현장 위치: {content.siteAddress}</p>
-              <p>홍보관: {content.modelHouseAddress}</p>
               <p>
                 시행: {content.developerName} · 시공: {content.constructorName}
               </p>

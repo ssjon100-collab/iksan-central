@@ -95,7 +95,6 @@ export function HeroSection({ content }: HeroSectionProps) {
                   {content.phoneNumber}
                 </a>
               </div>
-              <span className="text-xs sm:text-sm text-slate-500">{content.modelHouseAddress}</span>
             </div>
           </div>
 
