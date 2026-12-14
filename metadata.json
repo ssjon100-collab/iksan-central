@@ -1,0 +1,6 @@
+{
+  "name": "익산 센트럴카운티 공공지원민간임대",
+  "description": "전북 익산시 송학동 866세대 대단지 익산 센트럴카운티 공공지원민간임대 공식 분양홍보 홈페이지 및 통합 관리자 CMS (문의 1688-8768)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
